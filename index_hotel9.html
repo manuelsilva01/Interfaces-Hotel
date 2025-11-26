@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro a Hotel</title>
+</head>
+<body style="margin: 0;">
+    <article style="display: flex; flex-direction: column; position: fixed; width: 100%; height: 100%;">
+    <header>
+        <nav style="background: #8584EF; padding: 16px 0;">
+            <ul
+                style="margin: 0; display: flex; align-items: center; justify-content: center; gap: 32px; list-style: none;">
+                <li><a style="text-decoration: none; color: #FFFFFF; font-weight: 600;" href="index_hotel2.html">Inicio</a></li>
+                <li><a style="text-decoration: none; color: #FFFFFF; font-weight: 600;" href="#">Servicios</a></li>
+                <li><a style="text-decoration: none; color: #FFFFFF; font-weight: 600;" href="#">Blog</a></li>
+                <li><a style="text-decoration: none; color: #FFFFFF; font-weight: 600;" href="#">Nosotros</a></li>
+            </ul>
+        </nav>
+        <h1 style="text-align: center;">¡Bienvenido a Hotel Transylvania!</h1>
+    </header>
+
+    <section style="margin: 0 12% auto 12%;">
+
+        <div style="text-align: center;">
+            <h2>Registro de habitación</h2>
+            <p>Confirme sus datos y la modalidad de pago</p>
+            <h3>Características de la habitación</h3>
+        </div>
+<br>
+    <div style="text-align: center;">
+        <label for="Persona">Persona: </label>
+        <input  value="Persona" 
+                style="border-radius: 16px; border: 1px solid; padding: 3px 10px;" 
+                name="Persona" type="text" >
+        <label for="habitacion">Habitación: </label>
+        <input value="habitacion del cliente"  style="border-radius: 16px; border: 1px solid; padding: 3px 10px;" 
+                type="text"   name="habitacion"> 
+
+    </div>
+<br>
+    <div style="text-align: center;">
+        <label for="documento">Documento: </label>
+        <input  value="documento del cliente" 
+                style="border-radius: 16px; border: 1px solid; padding: 3px 10px;" 
+                name="documento" type="text">
+        <label for="T_estancia">Tiempo de estancia: </label>
+        <input value="Tiempo de estancia"
+                style="border-radius: 16px; border: 1px solid; padding: 3px 10px;"
+                type="text" name="T_estancia"> 
+    </div>
+<br>
+    <div style="text-align: center;">
+        <label for="T_pago">Total a pagar: </label>
+        <input  value="Total pago" 
+                style="border-radius: 16px; border: 1px solid; padding: 3px 10px;" 
+                type="text" name="T_pago">
+    </div>
+<br>
+<br>
+    <div style="text-align: center;">
+            <button style="text-decoration: none; background: #8584EF; color: #FFFFFF; border: none; border-radius: 16px; 
+            padding: 20px 15px; cursor: pointer;"
+            type="button" onclick="window.location.href='index_hotel3.html'" >Enviar recibo de pago por correo</button>
+            <button style="text-decoration: none; background: #8584EF; color: #FFFFFF; border: none; border-radius: 16px; 
+            padding: 20px 15px; cursor: pointer;"
+            type="button" onclick="window.location.href='index_hotel3.html'" >Pagar por PSE</button>
+            <button style="text-decoration: none; background: #8584EF; color: #FFFFFF; border: none; border-radius: 16px; 
+            padding: 20px 15px; cursor: pointer;"
+            type="button" onclick="window.location.href='index_hotel3.html'" >Regresar</button>  
+    </div>            
+    </section>
+
+
+    <footer style="background: #8835728f; display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 16px; padding: 16px; margin-top: 16px;">
+        <img style="width: 32px; aspect-ratio: 1/1; object-fit: contain;" src="facebook.png" alt="facebook">
+        <img style="width: 32px; aspect-ratio: 1/1; object-fit: contain;" src="instagram.png" alt="instagram">
+        <img style="width: 32px; aspect-ratio: 1/1; object-fit: contain;" src="youtube.png" alt="youtube">
+    </footer>
+    </article>
+
+</body>
+
+</html>

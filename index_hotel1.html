@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro a Hotel</title>
+</head>
+
+<body style="margin: 0;">
+    <article style="display: flex; flex-direction: column; position: fixed; width: 100%; height: 100%;">
+    <header>
+        <nav style="background: #8584EF; padding: 16px 0;">
+            <ul
+                style="margin: 0; display: flex; align-items: center; justify-content: center; gap: 32px; list-style: none;">
+                <li><a style="text-decoration: none; color: #FFFFFF; font-weight: 600;" href="#">Inicio</a></li>
+                <li><a style="text-decoration: none; color: #FFFFFF; font-weight: 600;" href="#">Servicios</a></li>
+                <li><a style="text-decoration: none; color: #FFFFFF; font-weight: 600;" href="#">Blog</a></li>
+                <li><a style="text-decoration: none; color: #FFFFFF; font-weight: 600;" href="#">Nosotros</a></li>
+            </ul>
+        </nav>
+        <h1 style="text-align: center;">¡Bienvenido a Hotel Transylvania!</h1>
+    </header>
+
+    <section style="margin: 0 12% auto 12%;">
+        <div style="text-align: center;">
+            <h2>Registro </h2>
+            <h3>Datos Personales</h3>
+        </div>
+
+        <form>
+            <div style="text-align: center;">
+                <label for="nombre_apellido">Nombres y apellido: </label>
+                <input style="border-radius: 16px; border: 1px solid; padding: 3px 10px;" type="text"
+                    name="nombre y apellido">
+                <label for="Seleccione_nacionalidad">Seleccione su nacionalidad: </label>
+                <select style="border-radius: 16px; border: 1px solid; padding: 3px 10px;" name="nacionalidad">
+                    <option value="Seleccione_nacionalidad" disabled selected> Seleccione su nacionalidad</option>
+                    <option value="Col">Colombia</option>
+                    <option value="Bra">Brasil</option>
+                    <option value="Ecu">Ecuador</option>
+                </select>
+            </div>
+            <br>
+            <div style="text-align: center;">
+                <label for="fecha_nacimiento">Fecha de nacimiento: </label>
+                <input style="border-radius: 16px; border: 1px solid; padding: 3px 10px;" type="date"
+                    name="fecha_nacimiento">
+            </div>
+            <br>
+            <div style="text-align: center;">
+                <label for="numero_documento">Número de documento: </label>
+                <input style="border-radius: 16px; border: 1px solid; padding: 3px 10px;" type="text"
+                    name="numero_documento">
+                <label for="Seleccione_tipo_documento">Seleccione tipo de documento: </label>
+                <select style="border-radius: 16px; border: 1px solid; padding: 3px 10px;" name="tipo de documento">
+                    <option value="Seleccione_tipo_documento" disabled selected> Seleccione tipo de documento</option>
+                    <option value="C.C.">Cédula de ciuddanía</option>
+                    <option value="C.E.">Cédula de extranjería</option>
+                </select>
+            </div>
+            <br>
+            <div style="text-align: center;">
+                <label for="Telefono_celular">Teléfono/celular: </label>
+                <input style="border-radius: 16px; border: 1px solid; padding: 3px 10px;" type="text"
+                    name="Telefono_celular">
+                <label for="email">Correo electrónico: </label>
+                <input style="border-radius: 16px; border: 1px solid; padding: 3px 10px;" type="text" name="email">
+            </div>
+            <br>
+            <div style="display: flex; width: 100%; justify-content: center;">
+                <button style="text-decoration: none; background: #8584EF; color: #FFFFFF; border: none; border-radius: 16px; 
+                padding: 5px 15px; cursor: pointer;"
+                type="button" onclick="window.location.href='index_hotel2.html'" >Guardar y continuar</button>
+            </div>
+        </form>
+    </section>
+
+    <footer style="background: #8b126b8f; display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 16px; padding: 16px; margin-top: 16px;">
+        <img style="width: 32px; aspect-ratio: 1/1; object-fit: contain;" src="facebook.png" alt="facebook">
+        <img style="width: 32px; aspect-ratio: 1/1; object-fit: contain;" src="instagram.png" alt="instagram">
+        <img style="width: 32px; aspect-ratio: 1/1; object-fit: contain;" src="youtube.png" alt="youtube">
+    </footer>
+    </article>
+</body>
+
+</html>
